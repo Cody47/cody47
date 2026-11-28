@@ -74,6 +74,13 @@
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cody47&theme=dark&hide_border=true&layout=compact" alt="Cody47's most used languages" />
-</p>
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cody47&theme=dark&hide_border=true&layout=compact" alt="Cody47's most used languages" />
+    </td>
+    <td>
+      <img src="https://raw.githubusercontent.com/Cody47/cody47/main/profile-summary-card-output/github_dark/4-productive-time.svg" alt="When Cody47 contributes, by hour of day (Asia/Kolkata)" />
+    </td>
+  </tr>
+</table>
