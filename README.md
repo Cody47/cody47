@@ -24,6 +24,35 @@
 
 ---
 
+### ⭐ Featured Projects
+
+<p align="center">
+  <a href="https://github.com/Cody47/Insta47-for-iOS">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Cody47&repo=Insta47-for-iOS&theme=dark&hide_border=true" alt="Insta47-for-iOS — a feature-rich Instagram mod for iOS" />
+  </a>
+</p>
+
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://github.com/Cody47/jsontree">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Cody47&repo=jsontree&theme=dark&hide_border=true" alt="jsontree — JSON visualisation in graph and tree form" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Cody47/QR-Generator">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Cody47&repo=QR-Generator&theme=dark&hide_border=true" alt="QR-Generator — QR code generator" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  🌐 Live demos: <a href="https://cody47-json.vercel.app/">Json Tree Viewer</a> · <a href="https://cody47.github.io/QR-Generator/">QR Generator</a>
+</p>
+
+---
+
 ### 🛠️ Tech Stack
 
 <p align="center">
